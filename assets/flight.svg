@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280">
+<title>Anurag Shukla — Computer Engineering at TIET Patiala</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0c1020"/><stop offset="1" stop-color="#302044"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d4baff" opacity=".13"/></pattern>
+<g id="rotor" fill="none" stroke="#ff86bd"><circle r="49"/><circle r="42" stroke-dasharray="2 6"/><path d="M0 0Q-18-40 0-38L0 0Q18 40 0 38Z" fill="#ff86bd"/><circle r="7" fill="#17152b"/></g>
+</defs>
+<rect width="1080" height="280" rx="22" fill="url(#bg)"/><rect width="1080" height="280" rx="22" fill="url(#grid)"/>
+<g font-family="monospace" font-size="17" letter-spacing="3" fill="#ff91c5">
+<text x="58" y="72">TIET PATIALA  /  CLASS OF 2029</text>
+<text x="54" y="156" font-family="Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-3" fill="#faf6ff">Anurag Shukla</text>
+<text x="58" y="212" fill="#d9cafa" letter-spacing="1" font-size="22">Computer Engineering</text></g>
+<g transform="translate(860 140)" stroke="#c3b4ff" fill="none">
+<path d="M-190 0H190M0-134V134" stroke-dasharray="5 7" opacity=".5"/>
+<circle r="130" stroke-dasharray="1 9" stroke-width="4"/>
+<path d="M-76-63L76 63M76-63L-76 63" stroke-width="10"/>
+<path d="M0-41L27-21V23L17 35H-17L-27 23V-21Z" stroke-width="3" fill="#18152c"/>
+<path d="M-11-9L0-21L11-9M-10 9H10M-10 17H10" stroke="#ff91c5" stroke-width="4"/>
+<use href="#rotor" transform="translate(-76 -63) rotate(55)"/><use href="#rotor" transform="translate(-76 63) rotate(-55)"/><use href="#rotor" transform="translate(76 -63) rotate(-55)"/><use href="#rotor" transform="translate(76 63) rotate(55)"/>
+</g></svg>
